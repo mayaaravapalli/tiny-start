@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buildwithmaya.com/sitemap.xml
+Host: https://buildwithmaya.com

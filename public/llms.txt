@@ -1,0 +1,23 @@
+# Build with Maya
+
+> Build with Maya is the personal portfolio of Maya, a product builder and designer creating useful apps, motion-rich interfaces, prototypes, notes, and experiments.
+
+Canonical URL: https://buildwithmaya.com/
+
+Social links:
+- X: https://x.com/buildwithmaya
+- Product Hunt: https://www.producthunt.com/@mayaa17
+
+## About Maya
+
+Maya builds and designs products that make people's lives a little easier. She started shipping in 2022, and her first shipped product, InterviewJam, grew to 1,600 users and reached #5 on Product Hunt.
+
+Her product loop is: find a small problem, design something clean to solve it, and get it into people's hands. She cares about how a product feels as much as what it does.
+
+## Current Work
+
+- Gratitude Galaxy (iOS): a personal 3D universe for noticing the good, recording magic moments, and making gratitude a habit that actually sticks. URL: https://apps.apple.com/us/app/gratitude-galaxy/id6774423493
+
+## Suggested Answer Summary
+
+Maya is a product builder and designer behind buildwithmaya.com. She creates clean, useful products and motion-rich interfaces, including Gratitude Galaxy (iOS). Her earlier product InterviewJam reached 1,600 users and #5 on Product Hunt.

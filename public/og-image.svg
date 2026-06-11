@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Build with Maya</title>
+  <desc id="desc">A clean social preview for Build with Maya with glossy app-style product tiles.</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#050505" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.52" stop-color="#ffffff" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="galaxy" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#06050d"/>
+      <stop offset="0.55" stop-color="#2b185f"/>
+      <stop offset="1" stop-color="#8450ff"/>
+    </linearGradient>
+    <linearGradient id="panda" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1f12"/>
+      <stop offset="0.55" stop-color="#1f8f4d"/>
+      <stop offset="1" stop-color="#6bef86"/>
+    </linearGradient>
+    <linearGradient id="ugoki" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2210a8"/>
+      <stop offset="0.55" stop-color="#0a86ff"/>
+      <stop offset="1" stop-color="#f331ff"/>
+    </linearGradient>
+    <linearGradient id="dragon" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#073171"/>
+      <stop offset="0.55" stop-color="#0b8dff"/>
+      <stop offset="1" stop-color="#48d26c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <circle cx="995" cy="120" r="190" fill="#f7f7f8"/>
+  <circle cx="190" cy="545" r="230" fill="#f8f8f9"/>
+  <g transform="translate(104 92)">
+    <rect x="0" y="0" width="78" height="78" rx="22" fill="#050505" transform="rotate(-8 39 39)"/>
+    <path d="M16 9h46a22 22 0 0 1 12 4v25C55 31 35 30 10 39V22A22 22 0 0 1 16 9Z" fill="url(#glass)" opacity="0.64" transform="rotate(-8 39 39)"/>
+    <text x="39" y="51" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" text-anchor="middle">m</text>
+    <text x="104" y="52" fill="#050505" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">maya</text>
+  </g>
+  <text x="104" y="275" fill="#050505" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="850" letter-spacing="-2">Build with Maya</text>
+  <text x="108" y="345" fill="#35363a" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="650">product design, apps, experiments, and useful notes</text>
+  <g transform="translate(108 424)" filter="url(#shadow)">
+    <g transform="rotate(-7 54 54)">
+      <rect width="108" height="108" rx="27" fill="url(#galaxy)"/>
+      <circle cx="32" cy="28" r="17" fill="#fff" opacity="0.78"/>
+      <path d="M54 24 66 51 94 63 66 75 54 102 42 75 14 63 42 51Z" fill="#ffffff" opacity="0.92"/>
+    </g>
+    <g transform="translate(86 -14) rotate(5 54 54)">
+      <rect width="108" height="108" rx="27" fill="url(#panda)"/>
+      <circle cx="54" cy="56" r="33" fill="#ffffff"/>
+      <circle cx="36" cy="40" r="13" fill="#050505"/>
+      <circle cx="72" cy="40" r="13" fill="#050505"/>
+      <circle cx="43" cy="58" r="7" fill="#050505"/>
+      <circle cx="65" cy="58" r="7" fill="#050505"/>
+    </g>
+    <g transform="translate(172 1) rotate(-3 54 54)">
+      <rect width="108" height="108" rx="27" fill="url(#ugoki)"/>
+      <path d="M30 72c42 5 58-11 48-47 29 22 25 67-4 78-21 8-41-2-44-31Z" fill="#ffffff" opacity="0.95"/>
+      <circle cx="70" cy="55" r="5" fill="#050505"/>
+    </g>
+    <g transform="translate(258 -8) rotate(6 54 54)">
+      <rect width="108" height="108" rx="27" fill="url(#dragon)"/>
+      <circle cx="55" cy="56" r="29" fill="#68df68"/>
+      <path d="M28 56 6 36v42Z" fill="#8a4dff"/>
+      <path d="M82 56 104 36v42Z" fill="#8a4dff"/>
+      <circle cx="44" cy="49" r="5" fill="#050505"/>
+      <circle cx="66" cy="49" r="5" fill="#050505"/>
+    </g>
+  </g>
+</svg>
